@@ -1,0 +1,20 @@
+{
+  "name": "video-watch",
+  "metadata": {
+    "description": "Give Claude a video input. /video downloads, extracts frames, transcribes, and hands it all to Claude."
+  },
+  "owner": {
+    "name": "losgiddy"
+  },
+  "plugins": [
+    {
+      "name": "video",
+      "description": "Watch a video (URL or local path). Downloads with yt-dlp, extracts frames with ffmpeg, pulls native captions.",
+      "author": {
+        "name": "losgiddy"
+      },
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

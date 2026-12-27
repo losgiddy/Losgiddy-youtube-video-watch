@@ -1,0 +1,6 @@
+{
+  "name": "video-watch",
+  "version": "0.1.0",
+  "description": "Give an agent video evidence: timestamped frames and native captions.",
+  "skills": "./skills/"
+}

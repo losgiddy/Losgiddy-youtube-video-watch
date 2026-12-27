@@ -1,0 +1,18 @@
+{
+  "name": "video",
+  "version": "0.1.0",
+  "description": "Give Claude video input: downloads with yt-dlp, extracts frames with ffmpeg, pulls captions, and hands the evidence to Claude.",
+  "author": {
+    "name": "losgiddy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "youtube",
+    "frames",
+    "transcription",
+    "yt-dlp",
+    "ffmpeg",
+    "multimodal"
+  ]
+}
